@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+.idea/
+.DS_Store
+data/
+outputs/
+results/
+logs/
+*.pt
+*.ckpt
