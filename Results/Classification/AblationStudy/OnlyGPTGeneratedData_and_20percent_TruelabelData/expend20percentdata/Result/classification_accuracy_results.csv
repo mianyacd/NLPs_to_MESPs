@@ -1,0 +1,6 @@
+CSV File,Total Rows,Matched,Accuracy
+FT_acre.csv,467,403,86.3
+FT_collected.csv,112,92,82.14
+FT_t2p.csv,312,292,93.59
+FT_cyber.csv,168,126,75.0
+FT_ibm-2.csv,160,122,76.25

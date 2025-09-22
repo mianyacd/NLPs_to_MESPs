@@ -1,0 +1,14 @@
+
+    📊 Summary of Classification Performance:
+
+    🔹 Average F1-Score (Mean of per-file F1s): 0.8736
+    🔹 Overall F1-Score (Pooled data): 0.9011
+
+    🔹 Average Precision: 0.8260
+    🔹 Overall Precision: 0.8565
+
+    🔹 Average Recall: 0.9284
+    🔹 Overall Recall: 0.9505
+
+    Results saved in /Users/mianyang/Desktop/PhD/Research/AccessControlPolicyAnalysis/Experimental/Feb18FTResult/RAGentData/OnlyGPTGeneratedData_and_25percent_TruelabelData/expend20percentdata/Result/classification_evaluation_results.csv
+    

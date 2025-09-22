@@ -1,0 +1,6 @@
+CSV File,Total Rows,Matched,Accuracy (%),Precision,Recall,F1-Score
+FT_acre.csv,409,352,86.06,0.8659,0.9643,0.9124
+FT_collected.csv,98,79,80.61,0.8202,0.9605,0.8848
+FT_t2p.csv,273,252,92.31,0.9393,0.9748,0.9567
+FT_cyber.csv,147,114,77.55,0.7442,0.8533,0.795
+FT_ibm-2.csv,140,111,79.29,0.7404,0.9747,0.8415

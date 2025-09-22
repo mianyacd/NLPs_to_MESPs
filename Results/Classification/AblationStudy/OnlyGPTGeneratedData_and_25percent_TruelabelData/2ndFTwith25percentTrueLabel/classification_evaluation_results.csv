@@ -1,0 +1,6 @@
+CSV File,Total Rows,Matched,Accuracy (%),Precision,Recall,F1-Score
+FT_withTL_ibm.csv,150,92,61.33,0.6029,0.9535,0.7387
+FT_withTL_cyber.csv,158,110,69.62,0.6471,0.8462,0.7333
+FT_withTL_collected.csv,105,82,78.1,0.8,0.9639,0.8743
+FT_withTL_acre.csv,438,346,79.0,0.791,0.9755,0.8736
+FT_withTL_t2p.csv,292,262,89.73,0.9036,0.9883,0.944
